@@ -2,7 +2,7 @@
 ##The problem
 Boot failed  into initrams when I have tried to setup Dm-Cache writeback cache using these [tutorials]( https://people.redhat.com/mskinner/rhug/q1.2016/dm-cache.pdf)
 
-(https://bugs.launchpad.net/ubuntu/+source/lvm2/+bug/1423796)
+https://bugs.launchpad.net/ubuntu/+source/lvm2/+bug/1423796
 
 ##The Solution
 Boot into [rescuecd ](http://www.system-rescue-cd.org/) 
